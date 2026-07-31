@@ -1,0 +1,30 @@
+&CONTROL
+    calculation  = 'scf'
+    pseudo_dir   = './pseudo/'
+    outdir       = './tmp/'
+    prefix       = 'Cr_bulk'
+    max_seconds  = 82800
+/
+&SYSTEM
+    ibrav        = 3
+    celldm(1)    = 5.45
+    nat          = 2
+    ntyp         = 1
+    ecutwfc      = 80
+    occupations  = 'smearing'
+    smearing     = 'mp'
+    degauss      = 0.02
+    nspin        = 2
+    starting_magnetization(1) = 0.5
+/
+&ELECTRONS
+    conv_thr     = 1.0D-5
+    mixing_beta  = 0.3
+/
+ATOMIC_SPECIES
+Cr 51.996 Cr.pbesol-spn-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS (crystal)
+Cr 0.0 0.0 0.0
+Cr 0.5 0.5 0.5
+K_POINTS (automatic)
+10 10 10 0 0 0

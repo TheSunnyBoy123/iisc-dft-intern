@@ -1,0 +1,32 @@
+&CONTROL
+ calculation='vc-relax'
+ prefix='Cr'
+ pseudo_dir='PSEUDO_DIR_TO_EDIT'
+ outdir='./tmp'
+/
+&SYSTEM
+ ibrav=0,nat=2,ntyp=2,
+ ecutwfc=70, ecutrho=560,
+ occupations='smearing', smearing='mp', degauss=0.03,
+ nspin=2,
+ starting_magnetization(1)=0.7,
+ starting_magnetization(2)=-0.7
+/
+&ELECTRONS
+ conv_thr=1.0d-5
+ mixing_beta=0.4
+/
+&IONS/
+&CELL/
+ATOMIC_SPECIES
+Cr1 52.0 Cr.pbesol-spn-kjpaw_psl.1.0.0.UPF
+Cr2 52.0 Cr.pbesol-spn-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+0 1.44 1.44
+1.44 0 1.44
+1.44 1.44 0
+ATOMIC_POSITIONS crystal
+Cr1 0 0 0
+Cr2 0.5 0.5 0.5
+K_POINTS automatic
+12 12 12 0 0 0

@@ -1,0 +1,30 @@
+&CONTROL
+    calculation  = 'scf'
+    pseudo_dir   = './pseudo/'
+    outdir       = './tmp/'
+    prefix       = 'Fe_bulk'
+    max_seconds  = 82800
+/
+&SYSTEM
+    ibrav        = 3
+    celldm(1)    = 5.416
+    nat          = 2
+    ntyp         = 1
+    ecutwfc      = 80
+    occupations  = 'smearing'
+    smearing     = 'mp'
+    degauss      = 0.02
+    nspin        = 2
+    starting_magnetization(1) = 2.2
+/
+&ELECTRONS
+    conv_thr     = 1.0D-5
+    mixing_beta  = 0.3
+/
+ATOMIC_SPECIES
+Fe 55.845 Fe.pbesol-spn-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS (crystal)
+Fe 0.0 0.0 0.0
+Fe 0.5 0.5 0.5
+K_POINTS (automatic)
+8 8 8 0 0 0

@@ -1,0 +1,37 @@
+&CONTROL
+    calculation   = 'scf'
+    pseudo_dir    = '/localscratch/metshub/JYOTI/sunraj/MoC/pseudo/'
+    outdir        = '/localscratch/metshub/JYOTI/sunraj/MoC/tmp/'
+    prefix        = 'MoC_dos'
+    forc_conv_thr = 1.0D-4
+    etot_conv_thr = 1.0D-6
+    disk_io       = 'low'
+/
+&SYSTEM
+    ibrav         = 0
+    nat           = 2
+    ntyp          = 2
+    ecutwfc       = 80
+    occupations   = 'smearing'
+    smearing      = 'mv'
+    degauss       = 0.02
+/
+&ELECTRONS
+    conv_thr         = 1.0D-8
+    mixing_beta      = 0.15
+    mixing_mode      = 'local-TF'
+    electron_maxstep = 250
+    diagonalization  = 'david'
+/
+ATOMIC_SPECIES
+Mo  95.940  Mo.pbesol-spn-kjpaw_psl.1.0.0.UPF
+C   12.011  C.pbesol-n-kjpaw_psl.1.0.0.UPF
+K_POINTS (automatic)
+12 12 12 0 0 0
+CELL_PARAMETERS (angstrom)
+      1.44592060900000     -2.50440795800000      0.00000000000000
+      1.44592060900000      2.50440795800000      0.00000000000000
+      0.00000000000000      0.00000000000000      2.80721662500000
+ATOMIC_POSITIONS (crystal)
+Mo   0.0000000000  0.0000000000  0.0000000000
+C   0.3333333333  0.6666666667  0.5000000000

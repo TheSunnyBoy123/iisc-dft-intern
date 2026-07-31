@@ -1,0 +1,12 @@
+&INPUTPP
+    prefix     = 'mn_slab_15'
+    outdir     = '/scratch/sunraj/Mn_wf/15layer/tmp/'
+    filplot    = 'reduced_15.pot'
+    plot_num   = 11
+/
+
+&PLOT
+    iflag        = 3
+    output_format = 3
+    filepp       = 'reduced_15.pp'
+/

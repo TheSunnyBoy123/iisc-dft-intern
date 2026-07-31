@@ -1,0 +1,63 @@
+&CONTROL
+    calculation  = 'scf'
+    pseudo_dir   = '/scratch/sunraj/Mn_wf/15layer/pseudo/'
+    outdir       = '/scratch/sunraj/Mn_wf/15layer/tmp/'
+    prefix       = 'mn_slab_15'
+    verbosity    = 'high'
+    tprnfor      = .true.
+    tstress      = .true.
+    disk_io      = 'low'
+    wf_collect   = .false.
+/
+&SYSTEM
+    ibrav        = 0
+    nat          = 15
+    ntyp         = 1
+    ecutwfc      = 50
+    ecutrho      = 400
+    occupations  = 'smearing'
+    smearing     = 'mv'
+    degauss      = 0.03
+    nspin        = 2
+    starting_magnetization(1) = 0.7
+    nosym        = .true.
+    noinv        = .true.
+/
+&ELECTRONS
+    conv_thr     = 1.0D-6
+    mixing_beta  = 0.05
+    mixing_mode  = 'local-TF'
+    mixing_ndim  = 8
+    electron_maxstep = 200
+    diagonalization = 'david'
+    startingpot  = 'atomic'
+    startingwfc  = 'atomic+random'
+/
+
+ATOMIC_SPECIES
+Mn 54.938 Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF
+
+ATOMIC_POSITIONS (crystal)
+Mn 0.00000000  0.00000000  0.12018248
+Mn 0.50000000  0.50000000  0.15397718
+Mn 0.00000000  0.00000000  0.18777189
+Mn 0.50000000  0.50000000  0.22156659
+Mn 0.00000000  0.00000000  0.25536130
+Mn 0.50000000  0.50000000  0.28915600
+Mn 0.00000000  0.00000000  0.32295070
+Mn 0.50000000  0.50000000  0.35674541
+Mn 0.00000000  0.00000000  0.39054011
+Mn 0.50000000  0.50000000  0.42433481
+Mn 0.00000000  0.00000000  0.45812952
+Mn 0.50000000  0.50000000  0.49192422
+Mn 0.00000000  0.00000000  0.52571892
+Mn 0.50000000  0.50000000  0.55951363
+Mn 0.00000000  0.00000000  0.59330833
+
+K_POINTS (automatic)
+15 15 1 0 0 0
+
+CELL_PARAMETERS (angstrom)
+2.7295  0.0000  0.0000
+0.0000  2.7295  0.0000
+0.0000  0.0000  43.9500

@@ -1,0 +1,22 @@
+&CONTROL
+ calculation='scf'
+ prefix='Mn_atom'
+ pseudo_dir='PSEUDO_DIR_TO_EDIT'
+ outdir='./tmp'
+/
+&SYSTEM
+ ibrav=1, celldm(1)=34.015, nat=1, ntyp=1,
+ ecutwfc=70, ecutrho=560,
+ occupations='fixed',
+ nspin=2
+ starting_magnetization(1)=0.9
+/
+&ELECTRONS
+ conv_thr=1.0d-5
+ mixing_beta=0.4
+/
+ATOMIC_SPECIES
+Mn 1.0 Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF
+ATOMIC_POSITIONS angstrom
+Mn 0 0 0
+K_POINTS gamma

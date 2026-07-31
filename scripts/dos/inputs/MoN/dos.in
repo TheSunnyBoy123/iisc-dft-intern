@@ -1,0 +1,7 @@
+&DOS
+    prefix     = 'MoN_dos'
+    outdir     = '/localscratch/metshub/JYOTI/sunraj/MoN/tmp/'
+    fildos     = 'MoN_dos.dos'
+    DeltaE     = 0.01
+    degauss    = 0.02
+/

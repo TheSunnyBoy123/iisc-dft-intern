@@ -1,0 +1,29 @@
+&CONTROL
+    calculation  = 'scf'
+    pseudo_dir   = '/scratch/sunraj/reference_energies/pseudo/'
+    outdir       = './tmp/'
+    prefix       = 'V_atom'
+    max_seconds  = 82800
+/
+&SYSTEM
+    ibrav        = 1
+    celldm(1)    = 37.8
+    nat          = 1
+    ntyp         = 1
+    ecutwfc      = 80
+    occupations  = 'fixed'
+    nspin        = 2
+    tot_magnetization = 3.0
+/
+&ELECTRONS
+    conv_thr     = 1.0D-5
+    mixing_beta  = 0.3
+    diagonalization = 'david'
+    startingpot  = 'atomic'
+    startingwfc  = 'atomic'
+/
+ATOMIC_SPECIES
+V 50.942 V.pbesol-spnl-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS (angstrom)
+V 0.0 0.0 0.0
+K_POINTS (gamma)

@@ -1,0 +1,51 @@
+&CONTROL
+    calculation   = 'scf'
+    pseudo_dir    = '/localscratch/metshub/JYOTI/sunraj/MoN/pseudo/'
+    outdir        = '/localscratch/metshub/JYOTI/sunraj/MoN/tmp/'
+    prefix        = 'MoN_dos'
+    forc_conv_thr = 1.0D-4
+    etot_conv_thr = 1.0D-6
+    disk_io       = 'low'
+/
+&SYSTEM
+    ibrav         = 0
+    nat           = 16
+    ntyp          = 2
+    ecutwfc       = 80
+    occupations   = 'smearing'
+    smearing      = 'mv'
+    degauss       = 0.02
+/
+&ELECTRONS
+    conv_thr         = 1.0D-8
+    mixing_beta      = 0.15
+    mixing_mode      = 'local-TF'
+    electron_maxstep = 250
+    diagonalization  = 'david'
+/
+ATOMIC_SPECIES
+Mo  95.940  Mo.pbesol-spn-kjpaw_psl.1.0.0.UPF
+N   14.007  N.pbesol-n-kjpaw_psl.1.0.0.UPF
+K_POINTS (automatic)
+6 6 6 0 0 0
+CELL_PARAMETERS (angstrom)
+      2.84328548400000     -4.92471491800000      0.00000000000000
+      2.84328548400000      4.92471491800000      0.00000000000000
+      0.00000000000000      0.00000000000000      5.62510982100000
+ATOMIC_POSITIONS (crystal)
+Mo   0.5105163750  0.4894836250  0.4923836363
+Mo   0.0210327500  0.5105163750  0.9923836363
+Mo   0.4894836250  0.9789672500  0.9923836363
+Mo   0.5105163750  0.0210327500  0.4923836363
+Mo   0.9789672500  0.4894836250  0.4923836363
+Mo   0.4894836250  0.5105163750  0.9923836363
+Mo   0.0000000000  0.0000000000  0.4863608587
+Mo   0.0000000000  0.0000000000  0.9863608587
+N   0.8333495078  0.1666504922  0.7470925689
+N   0.6666990155  0.8333495078  0.2470925689
+N   0.1666504922  0.3333009845  0.2470925689
+N   0.8333495078  0.6666990155  0.7470925689
+N   0.3333009845  0.1666504922  0.7470925689
+N   0.1666504922  0.8333495078  0.2470925689
+N   0.6666666667  0.3333333333  0.2222165256
+N   0.3333333333  0.6666666667  0.7222165256

@@ -1,0 +1,29 @@
+&CONTROL
+ calculation='vc-relax'
+ prefix='V'
+ pseudo_dir='PSEUDO_DIR_TO_EDIT'
+ outdir='./tmp'
+/
+&SYSTEM
+ ibrav=0,nat=1,ntyp=1,
+ ecutwfc=70, ecutrho=560,
+ occupations='smearing', smearing='mp', degauss=0.03,
+ nspin=1
+ 
+/
+&ELECTRONS
+ conv_thr=1.0d-5
+ mixing_beta=0.4
+/
+&IONS/
+&CELL/
+ATOMIC_SPECIES
+V 1.0 V.pbesol-spnl-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+0 1.515 1.515
+1.515 0 1.515
+1.515 1.515 0
+ATOMIC_POSITIONS crystal
+V 0 0 0
+K_POINTS automatic
+12 12 12 0 0 0

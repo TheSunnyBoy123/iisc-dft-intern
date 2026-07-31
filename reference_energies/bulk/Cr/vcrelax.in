@@ -1,0 +1,39 @@
+&CONTROL
+    calculation  = 'vc-relax'
+    pseudo_dir   = '/scratch/sunraj/reference_energies/pseudo/'
+    outdir       = './tmp/'
+    prefix       = 'Cr_bulk'
+    max_seconds  = 82800
+/
+&SYSTEM
+    ibrav        = 3
+    celldm(1)    = 5.44
+    nat          = 2
+    ntyp         = 2
+    ecutwfc      = 80
+    occupations  = 'smearing'
+    smearing     = 'mp'
+    degauss      = 0.02
+    nspin        = 2
+    starting_magnetization(1) = 0.7
+    starting_magnetization(2) = -0.7
+/
+&ELECTRONS
+    conv_thr     = 1.0D-5
+    mixing_beta  = 0.3
+    diagonalization = 'david'
+/
+&IONS
+    ion_dynamics = 'bfgs'
+/
+&CELL
+    cell_dynamics = 'bfgs'
+/
+ATOMIC_SPECIES
+Cr1 51.996 Cr.pbesol-spn-kjpaw_psl.1.0.0.UPF
+Cr2 51.996 Cr.pbesol-spn-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS (crystal)
+Cr1 0.0 0.0 0.0
+Cr2 0.5 0.5 0.5
+K_POINTS (automatic)
+10 10 10 0 0 0

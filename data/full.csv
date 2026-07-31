@@ -1,0 +1,26 @@
+﻿Compound,Formula,Experimentally Observed (black star),Crystal System,Sites,E above hull,Magnetic Ordering
+Mn-C,Mn7C3,★,Orthorhombic,40,,Ferrimagnetic
+,Mn3C,★,Orthorhombic,16,,Ferromagnetic
+,Mn5C2,★,Monoclinic,14,,Ferrimagnetic
+,Mn6C,,Cubic,28,,Ferrimagnetic
+,,,,,,
+,,,,,,
+Mo-N,MoN,★,Hexagonal,16,0,Non magnetic
+,Mo2N,★,Tetragonal,6,0.01,Non magnetic
+,,,,,,
+Mo-C,Mo2C,★,Orthorhombic,12,0,Non magnetic
+,MoC,★,Hexagonal,2,0,Non magnetic
+,,,,,,
+Cr-N,CrN,★,Cubic,2,0.05,Non-magnetic
+,,,,,,
+Cr-C,Cr23C6,★,Cubic,29,0,Non-magnetic
+,Cr3C2,★,Orthorhombic,20,0,Non-magnetic
+,Cr7C3,★,Hexagonal,80,0,Non-magnetic
+,Cr3C,★,Orthorhombic,16,0.01,Non-magnetic
+,,,,,,
+V-N,V8N,★,Tetragonal,18,0,Non-magnetic
+,,,,,,
+V-C,V2C,★,Orthorhombic,12,0,Non-magnetic
+,V6C5,★,Trigonal,33,0,Non-magnetic
+,V2C,★,Trigonal,3,< 0.01,Non-magnetic
+,V8C7,★,Cubic,60,< 0.01,Non-magnetic

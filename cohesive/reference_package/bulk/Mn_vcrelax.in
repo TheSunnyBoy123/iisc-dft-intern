@@ -1,0 +1,29 @@
+&CONTROL
+ calculation='vc-relax'
+ prefix='Mn'
+ pseudo_dir='PSEUDO_DIR_TO_EDIT'
+ outdir='./tmp'
+/
+&SYSTEM
+ ibrav=0,nat=1,ntyp=1,
+ ecutwfc=70, ecutrho=560,
+ occupations='smearing', smearing='mp', degauss=0.03,
+ nspin=2
+ starting_magnetization(1)=0.8
+/
+&ELECTRONS
+ conv_thr=1.0d-5
+ mixing_beta=0.4
+/
+&IONS/
+&CELL/
+ATOMIC_SPECIES
+Mn 1.0 Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF
+CELL_PARAMETERS angstrom
+0 1.835 1.835
+1.835 0 1.835
+1.835 1.835 0
+ATOMIC_POSITIONS crystal
+Mn 0 0 0
+K_POINTS automatic
+12 12 12 0 0 0

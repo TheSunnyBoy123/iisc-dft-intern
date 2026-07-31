@@ -1,0 +1,28 @@
+&CONTROL
+    calculation   = 'nscf'
+    pseudo_dir    = '/localscratch/metshub/JYOTI/sunraj/MoN/pseudo/'
+    outdir        = '/localscratch/metshub/JYOTI/sunraj/MoN/tmp/'
+    prefix        = 'MoN_dos'
+    forc_conv_thr = 1.0D-4
+    etot_conv_thr = 1.0D-6
+    disk_io       = 'low'
+/
+&SYSTEM
+    ibrav         = 0
+    nat           = 16
+    ntyp          = 2
+    ecutwfc       = 80
+    occupations   = 'smearing'
+    smearing      = 'mv'
+    degauss       = 0.02
+    nbnd          = 128
+/
+&ELECTRONS
+    conv_thr         = 1.0D-8
+    mixing_beta      = 0.15
+    mixing_mode      = 'local-TF'
+    electron_maxstep = 250
+    diagonalization  = 'david'
+/
+K_POINTS (automatic)
+12 12 12 0 0 0

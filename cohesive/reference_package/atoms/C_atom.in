@@ -1,0 +1,22 @@
+&CONTROL
+ calculation='scf'
+ prefix='C_atom'
+ pseudo_dir='PSEUDO_DIR_TO_EDIT'
+ outdir='./tmp'
+/
+&SYSTEM
+ ibrav=1, celldm(1)=34.015, nat=1, ntyp=1,
+ ecutwfc=70, ecutrho=560,
+ occupations='fixed',
+ nspin=1
+ 
+/
+&ELECTRONS
+ conv_thr=1.0d-5
+ mixing_beta=0.4
+/
+ATOMIC_SPECIES
+C 1.0 C.pbesol-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS angstrom
+C 0 0 0
+K_POINTS gamma

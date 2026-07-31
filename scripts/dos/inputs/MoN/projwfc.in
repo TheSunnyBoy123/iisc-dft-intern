@@ -1,0 +1,7 @@
+&PROJWFC
+    prefix     = 'MoN_dos'
+    outdir     = '/localscratch/metshub/JYOTI/sunraj/MoN/tmp/'
+    filproj    = 'MoN_dos.pdos'
+    DeltaE     = 0.01
+    degauss    = 0.02
+/

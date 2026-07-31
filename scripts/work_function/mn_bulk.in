@@ -1,0 +1,43 @@
+&CONTROL
+    calculation  = 'scf'
+    pseudo_dir   = '/scratch/sunraj/Mn_wf/50layer/pseudo/'
+    outdir       = '/scratch/sunraj/Mn_wf/50layer/tmp/'
+    prefix       = 'mn_bulk'
+    verbosity    = 'high'
+    tprnfor      = .true.
+    tstress      = .true.
+    disk_io      = 'low'
+    wf_collect   = .false.
+/
+&SYSTEM
+    ibrav        = 2
+    a            = 3.8601
+    nat          = 4
+    ntyp         = 1
+    ecutwfc      = 50
+    ecutrho      = 400
+    occupations  = 'smearing'
+    smearing     = 'mv'
+    degauss      = 0.02
+    nosym        = .false.
+    noinv        = .false.
+/
+&ELECTRONS
+    conv_thr     = 1.0D-6
+    mixing_beta  = 0.3
+    electron_maxstep = 200
+    diagonalization = 'david'
+    startingpot  = 'atomic'
+    startingwfc  = 'atomic+random'
+/
+ATOMIC_SPECIES
+Mn 54.938 Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF
+
+ATOMIC_POSITIONS (crystal)
+Mn 0.00 0.00 0.00
+Mn 0.50 0.50 0.00
+Mn 0.50 0.00 0.50
+Mn 0.00 0.50 0.50
+
+K_POINTS (automatic)
+15 15 15 0 0 0

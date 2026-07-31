@@ -1,0 +1,58 @@
+# PDFs and archives
+*.pdf
+*.tar.gz
+*.tar
+*.zip
+
+# macOS / editor temp files
+.DS_Store
+~$*
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# opencode session data
+.opencode/
+
+# VASP large outputs
+OUTCAR
+CHGCAR
+WAVECAR
+LOCPOT
+OSZICAR
+vasprun.xml
+DOSCAR
+PCDAT
+CONTCAR
+IBZKPT
+
+# Material-specific VASP calculation directories (excluded from repo)
+/scripts/Cr/
+/scripts/Fe2C/
+/scripts/Fe2N/
+/scripts/Fe3C_H/
+/scripts/Fe3C_O/
+/scripts/Fe3N/
+/scripts/Fe5C2/
+/scripts/FeN/
+/scripts/Iron/
+/scripts/mn/
+/scripts/Mn2N/
+/scripts/Mn3C/
+/scripts/Mn3N2/
+/scripts/Mn4N/
+/scripts/Mn5C2/
+/scripts/Mn6C/
+/scripts/Mn7C3/
+/scripts/MnN/
+/scripts/Mo/
+/scripts/V2C/
+/scripts/V2C_trigonal/
+/scripts/V6C5/
+/scripts/V8C7/
+/scripts/V8N/
+/scripts/gnn/
